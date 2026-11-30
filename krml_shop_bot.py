@@ -72,7 +72,7 @@ SUPPORT = os.getenv("SUPPORT", "").strip()
 REF_PERCENT = 5
 
 # Официальные адреса Crypto Pay API.
-CRYPTO_API = "https://crypt.bot" if os.getenv("CRYPTO_TESTNET") == "1" else "https://crypt.bot"
+CRYPTO_API = "https://send.tg" if os.getenv("CRYPTO_TESTNET") == "1" else "https://send.tg"
 
 DEFAULT_CATALOG = [
     (
